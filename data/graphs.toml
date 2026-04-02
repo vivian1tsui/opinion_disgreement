@@ -1,0 +1,454 @@
+# Small Datasets:
+["Zachary"]
+source = "KONECT"
+name = "Zachary"
+file_name = "Zachary"
+internal_name = "ucidata-zachary"
+total_n = 34
+total_m = 78
+LCC_n = 34
+LCC_m = 78
+lambda = 0.8677276707704821
+delta = 1.287
+gamma = 2.161
+
+["bio-celegans"]
+source = "NetworkRepo"
+name = "bio-celegans"
+file_name = "bio-celegans"
+prefix = "bio"
+internal_name = "bio-celegans"
+total_n = 453
+total_m = 2_025
+LCC_n = 453
+LCC_m = 2_025
+lambda = 0.9448054399944332
+delta = 1.132
+gamma = 2.621
+
+["web-polblogs"]
+source = "NetworkRepo"
+name = "web-polblogs"
+file_name = "web-polblogs"
+prefix = "web"
+internal_name = "web-polblogs"
+total_n = 643
+total_m = 2_280
+LCC_n = 643
+LCC_m = 2_280
+lambda = 0.9705352560684728
+delta = 1.300
+gamma = 2.021
+
+["Protein"]
+source = "NetworkRepo"
+name = "Protein"
+file_name = "Protein"
+prefix = "bio"
+internal_name = "bio-yeast"
+total_n = 1_458
+total_m = 1_948
+LCC_n = 1_458
+LCC_m = 1_948
+lambda = 0.991667285074455
+delta = 3.081
+gamma = 2.879
+
+["soc-hamsterster"]
+source = "NetworkRepo"
+name = "soc-hamsterster"
+file_name = "soc-hamsterster"
+prefix = "soc"
+internal_name = "soc-hamsterster"
+total_n = 2_000
+total_m = 16_097
+LCC_n = 2_000
+LCC_m = 16_097
+lambda = 0.9840144736703762
+delta = 1.140
+gamma = 2.421
+
+["socfb-Amherst41"]
+source = "NetworkRepo"
+name = "socfb-Amherst41"
+file_name = "socfb-Amherst41"
+prefix = "socfb"
+internal_name = "socfb-Amherst41"
+total_n = 2_235
+total_m = 90_954
+LCC_n = 2_235
+LCC_m = 90_954
+lambda = 0.8803910350809521
+delta = 1.013
+gamma = 2.361
+
+["Human proteins (Vidal)"]
+source = "KONECT"
+name = "Human proteins (Vidal)"
+file_name = "Human proteins (Vidal)"
+internal_name = "maayan-vidal"
+total_n = 3_133
+total_m = 6_726
+LCC_n = 2_783
+LCC_m = 6_007
+lambda = 0.966135889572968
+delta = 1.515
+gamma = 2.132
+
+["bio-grid-worm"]
+source = "NetworkRepo"
+name = "bio-grid-worm"
+file_name = "bio-grid-worm"
+prefix = "bio"
+internal_name = "bio-grid-worm"
+total_n = 3_343
+total_m = 6_437
+LCC_n = 3_343
+LCC_m = 6_437
+lambda = 0.9646010077094246
+delta = 1.681
+gamma = 2.161
+
+["socfb-Mich67"]
+source = "NetworkRepo"
+name = "socfb-Mich67"
+file_name = "socfb-Mich67"
+prefix = "socfb"
+internal_name = "socfb-Mich67"
+total_n = 3_745
+total_m = 81_901
+LCC_n = 3_745
+LCC_m = 81_901
+lambda = 0.8841126679804744
+delta = 1.025
+gamma = 2.521
+
+["soc-PagesTVshow"]
+source = "NetworkRepo"
+name = "soc-PagesTVshow"
+file_name = "soc-PagesTVshow"
+prefix = "soc"
+internal_name = "fb-pages-tvshow"
+total_n = 3_892
+total_m = 17_239
+LCC_n = 3_892
+LCC_m = 17_239
+lambda = 0.9972603853716013
+delta = 1.766
+gamma = 2.740
+
+["web-EPA"]
+source = "NetworkRepo"
+name = "web-EPA"
+file_name = "web-EPA"
+prefix = "web"
+internal_name = "web-EPA"
+total_n = 4_253
+total_m = 8_897
+LCC_n = 4_253
+LCC_m = 8_897
+lambda = 0.9692272514023993
+delta = 1.791
+gamma = 2.461
+
+["web-spam"]
+source = "NetworkRepo"
+name = "web-spam"
+file_name = "web-spam"
+prefix = "web"
+internal_name = "web-spam"
+total_n = 4_767
+total_m = 37_375
+LCC_n = 4_767
+LCC_m = 37_375
+lambda = 0.9933379092849627
+delta = 1.126
+gamma = 2.381
+
+["socfb-American75"]
+source = "NetworkRepo"
+name = "socfb-American75"
+file_name = "socfb-American75"
+prefix = "socfb"
+internal_name = "socfb-American75"
+total_n = 6_370
+total_m = 217_654
+LCC_n = 6_370
+LCC_m = 217_654
+lambda = 0.9323725576758536
+delta = 1.016
+gamma = 2.441
+
+["socfb-MIT"]
+source = "NetworkRepo"
+name = "socfb-MIT"
+file_name = "socfb-MIT"
+prefix = "socfb"
+internal_name = "socfb-MIT"
+total_n = 6_402
+total_m = 251_230
+LCC_n = 6_402
+LCC_m = 251_230
+lambda = 0.8799003931905849
+delta = 1.013
+gamma = 2.221
+
+["Routeviews"]
+source = "KONECT"
+name = "Routeviews"
+file_name = "Routeviews"
+internal_name = "as20000102"
+total_n = 6_474
+total_m = 13_895
+LCC_n = 6_474
+LCC_m = 13_895
+lambda = 0.9626378149734743
+delta = 1.617
+gamma = 2.462
+
+["socfb-CMU"]
+source = "NetworkRepo"
+name = "socfb-CMU"
+file_name = "socfb-CMU"
+prefix = "socfb"
+internal_name = "socfb-CMU"
+total_n = 6_621
+total_m = 249_959
+LCC_n = 6_621
+LCC_m = 249_959
+lambda = 0.9251983526800144
+delta = 1.014
+gamma = 2.301
+
+["soc-PagesGovernment"]
+source = "NetworkRepo"
+name = "soc-PagesGovernment"
+file_name = "soc-PagesGovernment"
+prefix = "soc"
+internal_name = "fb-pages-government"
+total_n = 7_057
+total_m = 89_429
+LCC_n = 7_057
+LCC_m = 89_429
+lambda = 0.9668259385473938
+delta = 1.082
+gamma = 2.751
+
+["socfb-Duke14"]
+source = "NetworkRepo"
+name = "socfb-Duke14"
+file_name = "socfb-Duke14"
+prefix = "socfb"
+internal_name = "socfb-Duke14"
+total_n = 9_885
+total_m = 506_437
+LCC_n = 9_885
+LCC_m = 506_437
+lambda = 0.9571477319406692
+delta = 1.010
+gamma = 2.061
+
+["socfb-Bingham82"]
+source = "NetworkRepo"
+name = "socfb-Bingham82"
+file_name = "socfb-Bingham82"
+prefix = "socfb"
+internal_name = "socfb-Bingham82"
+total_n = 10_001
+total_m = 362_892
+LCC_n = 10_001
+LCC_m = 362_892
+lambda = 0.8441774824104679
+delta = 1.015
+gamma = 2.421
+
+["ca-HepPh"]
+source = "NetworkRepo"
+name = "ca-HepPh"
+file_name = "ca-HepPh"
+prefix = "ca"
+internal_name = "ca-HepPh"
+total_n = 11_204
+total_m = 117_619
+LCC_n = 11_204
+LCC_m = 117_619
+lambda = 0.9982214861887174
+delta = 1.177
+gamma = 2.081
+
+["socfb-Stanford3"]
+source = "NetworkRepo"
+name = "socfb-Stanford3"
+file_name = "socfb-Stanford3"
+prefix = "socfb"
+internal_name = "socfb-Stanford3"
+total_n = 11_586
+total_m = 568_309
+LCC_n = 11_586
+LCC_m = 568_309
+lambda = 0.9129385100046791
+delta = 1.011
+gamma = 2.001
+
+["socfb-Baylor93"]
+source = "NetworkRepo"
+name = "socfb-Baylor93"
+file_name = "socfb-Baylor93"
+prefix = "socfb"
+internal_name = "socfb-Baylor93"
+total_n = 12_799
+total_m = 679_815
+LCC_n = 12_799
+LCC_m = 679_815
+lambda = 0.8321949810003576
+delta = 1.010
+gamma = 2.061
+
+["ca-AstroPh"]
+source = "NetworkRepo"
+name = "ca-AstroPh"
+file_name = "ca-AstroPh"
+prefix = "ca"
+internal_name = "ca-AstroPh"
+total_n = 17_903
+total_m = 196_972
+LCC_n = 17_903
+LCC_m = 196_972
+lambda = 0.9937145508477826
+delta = 1.096
+gamma = 2.861
+
+["soc-Gplus"]
+source = "NetworkRepo"
+name = "soc-Gplus"
+file_name = "soc-Gplus"
+prefix = "soc"
+internal_name = "soc-gplus"
+total_n = 23_613
+total_m = 39_182
+LCC_n = 23_613
+LCC_m = 39_182
+lambda = 0.994170686541555
+delta = 3.654
+gamma = 2.621
+
+["CAIDA"]
+source = "KONECT"
+name = "CAIDA"
+file_name = "CAIDA"
+internal_name = "as-caida20071105"
+total_n = 26_475
+total_m = 53_381
+LCC_n = 26_475
+LCC_m = 53_381
+lambda = 0.988802774043981
+delta = 1.607
+gamma = 2.509
+
+["soc-PagesArtist"]
+source = "NetworkRepo"
+name = "soc-PagesArtist"
+file_name = "soc-PagesArtist"
+prefix = "soc"
+internal_name = "fb-pages-artist"
+total_n = 50_515
+total_m = 819_090
+LCC_n = 50_515
+LCC_m = 819_090
+lambda = 0.9602215733445185
+delta = 1.038
+gamma = 2.261
+
+["Brightkite"]
+source = "KONECT"
+name = "Brightkite"
+file_name = "Brightkite"
+internal_name = "loc-brightkite_edges"
+total_n = 58_228
+total_m = 214_078
+LCC_n = 56_739
+LCC_m = 212_945
+lambda = 0.9961609358010206
+delta = 1.269
+gamma = 2.481
+
+# Large Datasets:
+
+["soc-twitter-follows"]
+source = "NetworkRepo"
+name = "soc-twitter-follows"
+file_name = "soc-twitter-follows"
+prefix = "soc"
+internal_name = "soc-twitter-follows"
+total_n = 404_719
+total_m = 713_319
+LCC_n = 404_719
+LCC_m = 713_319
+lambda = 0.9967816468522307
+
+["soc-delicious"]
+source = "NetworkRepo"
+name = "soc-delicious"
+file_name = "soc-delicious"
+prefix = "soc"
+internal_name = "soc-delicious"
+total_n = 536_108
+total_m = 1_365_961
+LCC_n = 536_108
+LCC_m = 1_365_961
+lambda = 0.9992318999062597
+
+["soc-youtube-snap"]
+source = "NetworkRepo"
+name = "soc-youtube-snap"
+file_name = "soc-youtube-snap"
+prefix = "soc"
+internal_name = "soc-youtube-snap"
+total_n = 1_134_890
+total_m = 2_987_624
+LCC_n = 1_134_890
+LCC_m = 2_987_624
+lambda = 0.9979721650958396
+
+["soc-hyves"]
+source = "KONECT"
+name = "soc-hyves"
+file_name = "soc-hyves"
+internal_name = "hyves"
+total_n = 1_402_673
+total_m = 2_777_419
+LCC_n = 1_402_673
+LCC_m = 2_777_419
+lambda = 0.9793428672569988
+
+["delaunay-n24"]
+source = "NetworkRepo"
+name = "delaunay-n24"
+file_name = "delaunay-n24"
+prefix = "misc"
+internal_name = "delaunay_n24"
+total_n = 16_777_216
+total_m = 50_331_601
+LCC_n = 16_777_216
+LCC_m = 50_331_601
+lambda = 0.9999962789393516
+
+["road_usa"]
+source = "FILE"
+name = "road_usa"
+file_name = "road_usa"
+total_n = 23_947_347
+total_m = 28_854_312
+LCC_n = 23_947_347
+LCC_m = 28_854_312
+
+["socfb-konect"]
+source = "NetworkRepo"
+name = "socfb-konect"
+file_name = "socfb-konect"
+prefix = "socfb"
+internal_name = "socfb-konect"
+total_n = 59_216_211
+total_m = 92_522_017
+LCC_n = 58_790_782
+LCC_m = 92_208_195
